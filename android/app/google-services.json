@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "487959422790",
+    "project_id": "activite-3-flutter",
+    "storage_bucket": "activite-3-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487959422790:android:6a2f8c575ff30d19a96747",
+        "android_client_info": {
+          "package_name": "com.felixdev.activite_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPgU8mbLS7JlauP59zQYcoi7cTPfPA580"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487959422790:android:a1a509ec23c23789a96747",
+        "android_client_info": {
+          "package_name": "com.felixdev.testfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPgU8mbLS7JlauP59zQYcoi7cTPfPA580"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
